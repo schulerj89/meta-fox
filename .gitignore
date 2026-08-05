@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+api-logs/
+debug-artifacts/
+coverage/
+.vite/
+*.mp3
+*.wav
+!public/audio/.gitkeep

@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-08-05T22:18:06.865Z",
+  "files": [
+    {
+      "file": ".gitkeep",
+      "bytes": 0
+    },
+    {
+      "file": "m1.ogg",
+      "bytes": 512045
+    },
+    {
+      "file": "m2.ogg",
+      "bytes": 513298
+    },
+    {
+      "file": "m3.ogg",
+      "bytes": 512045
+    },
+    {
+      "file": "sfx_boost.ogg",
+      "bytes": 36406
+    },
+    {
+      "file": "sfx_boss.ogg",
+      "bytes": 36406
+    },
+    {
+      "file": "sfx_damage.ogg",
+      "bytes": 36406
+    },
+    {
+      "file": "sfx_fire.ogg",
+      "bytes": 36406
+    },
+    {
+      "file": "sfx_hit.ogg",
+      "bytes": 36406
+    },
+    {
+      "file": "sfx_lock.ogg",
+      "bytes": 36406
+    },
+    {
+      "file": "sfx_pickup.ogg",
+      "bytes": 36406
+    },
+    {
+      "file": "sfx_roll.ogg",
+      "bytes": 36406
+    },
+    {
+      "file": "sfx_surge.ogg",
+      "bytes": 36406
+    },
+    {
+      "file": "title.ogg",
+      "bytes": 512462
+    }
+  ]
+}
